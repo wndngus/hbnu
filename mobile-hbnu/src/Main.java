@@ -20,7 +20,7 @@ public class Main {
             System.out.println("7. 이미 예매된 좌석 확인");
             System.out.println("8. 남은 좌석 확인");
             System.out.println("9. 영화 예매 정보 전체 출력");
-            System.out.println("0. 종료");3
+            System.out.println("0. 종료");
 
 
             System.out.print("메뉴 선택 : ");
